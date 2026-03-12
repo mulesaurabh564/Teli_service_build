@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Teli_service_build/static/css/main.952a38fc.css",
+    "main.js": "/Teli_service_build/static/js/main.dc7de01c.js",
+    "static/js/453.913ca030.chunk.js": "/Teli_service_build/static/js/453.913ca030.chunk.js",
+    "index.html": "/Teli_service_build/index.html",
+    "main.952a38fc.css.map": "/Teli_service_build/static/css/main.952a38fc.css.map",
+    "main.dc7de01c.js.map": "/Teli_service_build/static/js/main.dc7de01c.js.map",
+    "453.913ca030.chunk.js.map": "/Teli_service_build/static/js/453.913ca030.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.952a38fc.css",
+    "static/js/main.dc7de01c.js"
+  ]
+}
